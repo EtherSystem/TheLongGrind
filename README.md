@@ -293,7 +293,7 @@ It does not cover unique upgrades. Some upgrades can only be checked once the ga
 
 ## Installation
 
-1. Own the DLC Tales from the Far Territory.
+1. You need to own the DLC TFTFT, the mod will not work properly without it.
 2. Install MelonLoader 0.7.2 *non-nightly*.
 3. Install [ModData](https://github.com/dommrogers/ModData) and [ModSettings](https://github.com/DigitalzombieTLD/ModSettings/).
 4. Place `TheLongGrind.dll` inside your `Mods` folder.
