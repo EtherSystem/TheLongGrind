@@ -6,7 +6,7 @@ A single level does almost nothing. A hundred of them do.
 
 *You survived, it's great, I'm happy for you. But now what are you gonna do with those 40 wolf pelts?*
 
-![The upgrade tree](Assets/tree.jpg)
+![The upgrade tree](tree.jpg)
 
 ## Overview
 
