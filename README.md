@@ -6,6 +6,8 @@ A single level does almost nothing. A hundred of them do.
 
 *You survived, it's great, I'm happy for you. But now what are you gonna do with those 40 wolf pelts?*
 
+![The upgrade tree](Assets/tree.jpg)
+
 ## Overview
 
 The Long Grind is built around one loop: gather, convert, upgrade, repeat.
@@ -243,6 +245,35 @@ The tables below are an **estimated compatibility matrix** based on the code of 
 | **Sky Co-op** | 🔴 **Not supported** | It takes over hunger, thirst, sleep and saving for multiplayer. |
 | **Safehouse Customization Plus** | 🟠 **Partial compatibility** | Picking up or moving your grinder can make it lose its identity. If that happens, release the grinder from the grind tab and choose it again. Your points and the items inside are not affected. The old grinder is not a decoration, so it should stay in place. |
 | **Seamless Interiors** | 🟠 **Partial compatibility** | Interiors become part of the region, so a grinder chosen before installing or removing the mod will not be recognized anymore. Release it and choose it again. The old grinder is outdoors and is not affected. |
+| **Hunger Revamped** | 🟡 **Compatible, balance changes** | Slow Burn only reduces the calories you burn, not the ones moved to or from your stored calories. Hunger Revamped works with percentages of the hunger bar, so with Full Belly you need more calories to be well fed, and you start starving a bit earlier. Empty Stomach starts when Hunger Revamped begins to hurt you, not when you reach 0 calories. |
+| **Universal Tweaks** | 🟡 **Compatible, reload needed** | Pack Mule also applies to its additional carry weight. If you change that setting during a game, the total can be wrong until you change scene. |
+| **Expanded Ai Framework** (Tracking Wolf) | 🟡 **Compatible, one upgrade ignored** | Tracking wolves always know where you are, so Faint Scent has no effect on them. |
+| **Better Skill XP** | 🟡 **Compatible, slower skills** | It gives skill points based on the time spent. Quick Hands and Quick Spark shorten that time, so you will earn fewer skill points. |
+| **Item Weight Tweaker** | 🟡 **Compatible, balance changes** | Meat and other items priced per kilogram are worth fewer points if you make them lighter. |
+| **QoL** | 🟡 **Compatible, one option to avoid** | With its void trash can option, do not use a trash can as a grinder: the items inside are slowly ruined, and ruined items are worth nothing. |
+| **Steam Railway** | 🟡 **Compatible, one upgrade ignored** | Bridge stages have a fixed duration, Quick Hands does not shorten them. |
+| **Pathfinders Ascent** | 🟡 **Compatible, harder to reach** | It blocks many paths of Timberwolf Mountain, one of the possible regions of the old grinder. |
+| **Lithar's Ridge**, **Friendly Inlet**, **Shortcuts**, **Great Bare Island** | 🟡 **Compatible, to check in game** | They add or remove objects in regions where the old grinder can be. It should stay reachable, but this was not tested. |
+| **Survivor's Legacy** | 🟡 **Compatible, false death** | It shares your legacy as soon as the game tries to kill you, even when Not Today saves you. |
+
+### Mods that touch the same systems without conflict
+
+| Mod | Estimated compatibility | Why |
+| --- | --- | --- |
+| **Major Miseries** | 🟢 **Compatible, effects stack** | Its penalties are applied on top of your upgrades. Iron Constitution counts against the lost maximum condition, Soft Landing also lowers the risk of a broken leg, and locked gauges stay locked. Hard To Kill does not bring back a recovery that Major Miseries disabled. Thick Skin only affects the vanilla cold gauge, not the internal body temperature, and Quick Healer only affects vanilla afflictions. Lucky Step also avoids the severe sprain that would replace the vanilla one, but not a broken leg. After Last Ember, the cold gauge can still be locked. |
+| **Minor Miseries** | 🟢 **Compatible, effects stack** | Back Pain removes its weight after the Pack Mule bonus, and the crafting penalties apply to the time already reduced by Quick Hands. |
+| **Expanded Skills** | 🟢 **Compatible, effects stack** | Quick Spark, Quick Hands and Stubborn stack with the Fire Starting, Gunsmithing and Cooking buffs. Empty Stomach applies before or after the Cooking buff with the same result. |
+| **WeatherOverhaul** | 🟢 **Compatible, effects stack** | It controls the weather, The Long Grind only changes how your survivor reacts to it. |
+| **Muscle** | 🟢 **Compatible, effects stack** | Pack Mule also applies to the carry weight gained from muscle. Slow Burn does not change the calories Muscle counts as burned, but you will eat less often, which makes muscle harder to build. |
+| **Carcass Yield Tweaker** | 🟢 **Compatible, effects stack** | Butcher applies first, then its own harvesting times. |
+| **The Long Mood**, **Pain Component**, **Stalker Aids And Supplements** | 🟢 **Compatible, effects stack** | Their action time penalties apply to the time already reduced by your upgrades. |
+| **Oxygen Levels**, **Sonic Mode**, **Cozy Cushions** | 🟢 **Compatible, effects stack** | Their stamina and fatigue changes stack with yours. |
+| **Improved Afflictions**, **Afflictions And Buffs**, **Catch Cold Mod**, **Conditional Condition Loss**, **Sprainkle** | 🟢 **Compatible, effects stack** | They change afflictions, sprains or condition loss without replacing what your upgrades modify. Lucky Step also avoids the sprains of Improved Afflictions. |
+| **Forager's Delight**, **Improved Clothing**, **Seamless Outdoors**, **Architect** | 🟢 **Compatible, effects stack** | Carry weight, wetness, body temperature and building times stack with your upgrades. |
+| **Search Everything**, **Storage Problem**, **Improved Tales**, **Pause In Journal** | 🟢 **Compatible** | They change the container or journal screens in other places. |
+| **House Lights**, **Relentless Night**, **Foods by 'Calorie Waltz'** | 🟢 **Compatible, effects stack** | They allow more light or more actions at night, Cat's Eyes adds to them. |
+| **Infinite Cheat Death** | 🟢 **Compatible** | Not Today acts before death. If you die anyway, cheating death works as usual. |
+| **Tiny Tweaks: Fall Death Goat** | 🟢 **Compatible** | Cliffs are not instantly deadly anymore, so Not Today can save you from these falls. |
 
 ### Mods that change how fast you earn points
 

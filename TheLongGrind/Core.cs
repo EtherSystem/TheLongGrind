@@ -1,6 +1,5 @@
 [assembly: MelonInfo(typeof(TheLongGrind.Core), "TheLongGrind", "1.0.0", "EtherSystem", null)]
 [assembly: MelonGame("Hinterland", "TheLongDark")]
-[assembly: MelonAdditionalDependencies("ModSettings", "ModData")]
 
 namespace TheLongGrind
 {
